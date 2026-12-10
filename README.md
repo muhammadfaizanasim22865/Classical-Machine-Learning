@@ -157,12 +157,15 @@ Production AI Engineering
 
 **Muhammad Faizan Asim**
 
-Aspiring AI Engineer focused on Machine Learning, AI systems, automation, and practical AI applications.
+Building Agentic AI Systems & ML Products — Python | FastAPI | AI Agents | Machine Learning. BS Software Engineering '28, Abasyn University.
 
 GitHub: [muhammadfaizanasim22865](https://github.com/muhammadfaizanasim22865)
 
+LinkedIn: https://www.linkedin.com/in/muhammadfaizanasim · Portfolio: https://muhammadfaizanasim.qzz.io
+
 ## License
 
-This repository contains educational implementations and datasets from various sources.
+MIT — see [LICENSE](LICENSE). Dataset licensing and attribution requirements remain subject to the original dataset sources.
 
-Code written for this repository can be used under the terms of the repository's license. Dataset licensing and attribution requirements remain subject to the original dataset sources.
+
+ 
